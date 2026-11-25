@@ -613268,75 +613268,11 @@
             }
         },
         {
-            "Latn": "halve",
-            "Shaw": "𐑣𐑨𐑝",
-            "pos": "VVB",
-            "ipa": "hÆv",
-            "freq": 25,
-            "var": "RRPVar",
-            "mergers": [
-                "trap-bath"
-            ],
-            "lemma": {
-                "Latn": "halve",
-                "pos": "VVI",
-                "Shaw": "𐑣𐑭𐑝"
-            }
-        },
-        {
             "Latn": "halves",
             "Shaw": "𐑣𐑨𐑝𐑟",
             "pos": "VVZ",
             "ipa": "hÆvz",
             "freq": 54,
-            "var": "RRPVar",
-            "mergers": [
-                "trap-bath"
-            ],
-            "lemma": {
-                "Latn": "halve",
-                "pos": "VVI",
-                "Shaw": "𐑣𐑭𐑝"
-            }
-        },
-        {
-            "Latn": "halving",
-            "Shaw": "𐑣𐑨𐑝𐑦𐑙",
-            "pos": "VVG",
-            "ipa": "ˈhÆvɪŋ",
-            "freq": 21,
-            "var": "RRPVar",
-            "mergers": [
-                "trap-bath"
-            ],
-            "lemma": {
-                "Latn": "halve",
-                "pos": "VVI",
-                "Shaw": "𐑣𐑭𐑝"
-            }
-        },
-        {
-            "Latn": "halved",
-            "Shaw": "𐑣𐑨𐑝𐑛",
-            "pos": "VVN",
-            "ipa": "hÆvd",
-            "freq": 125,
-            "var": "RRPVar",
-            "mergers": [
-                "trap-bath"
-            ],
-            "lemma": {
-                "Latn": "halve",
-                "pos": "VVI",
-                "Shaw": "𐑣𐑭𐑝"
-            }
-        },
-        {
-            "Latn": "halved",
-            "Shaw": "𐑣𐑨𐑝𐑛",
-            "pos": "VVD",
-            "ipa": "hÆvd",
-            "freq": 63,
             "var": "RRPVar",
             "mergers": [
                 "trap-bath"
@@ -613356,22 +613292,6 @@
             "ipa": "hⱭːvd",
             "freq": 17,
             "var": "RRP",
-            "lemma": {
-                "Latn": "halved",
-                "pos": "AJ0",
-                "Shaw": "𐑣𐑭𐑝𐑛"
-            }
-        },
-        {
-            "Latn": "halved",
-            "Shaw": "𐑣𐑨𐑝𐑛",
-            "pos": "AJ0",
-            "ipa": "hÆvd",
-            "freq": 17,
-            "var": "RRPVar",
-            "mergers": [
-                "trap-bath"
-            ],
             "lemma": {
                 "Latn": "halved",
                 "pos": "AJ0",
@@ -760752,19 +760672,6 @@
             "pos": "NN2",
             "ipa": "leɪz",
             "freq": 24,
-            "var": "RRP",
-            "lemma": {
-                "Latn": "lay",
-                "pos": "NN1",
-                "Shaw": "𐑤𐑱"
-            }
-        },
-        {
-            "Latn": "lasts",
-            "Shaw": "𐑤𐑭𐑕𐑑𐑕",
-            "pos": "NN2",
-            "ipa": "lⱭːsts",
-            "freq": 0,
             "var": "RRP",
             "lemma": {
                 "Latn": "lay",
@@ -1572978,36 +1572885,6 @@
             }
         }
     ],
-    "cannot_NN1_𐑒𐑨𐑯𐑪𐑑": [
-        {
-            "Latn": "cannot",
-            "Shaw": "𐑒𐑨𐑯𐑪𐑑",
-            "pos": "NN1",
-            "ipa": "ˈkænɒt",
-            "freq": 0,
-            "var": "RRP",
-            "lemma": {
-                "Latn": "cannot",
-                "pos": "NN1",
-                "Shaw": "𐑒𐑨𐑯𐑪𐑑"
-            }
-        }
-    ],
-    "cannot_VVI_𐑒𐑨𐑯𐑪𐑑": [
-        {
-            "Latn": "cannot",
-            "Shaw": "𐑒𐑨𐑯𐑪𐑑",
-            "pos": "VVI",
-            "ipa": "ˈkænɒt",
-            "freq": 0,
-            "var": "RRP",
-            "lemma": {
-                "Latn": "cannot",
-                "pos": "VVI",
-                "Shaw": "𐑒𐑨𐑯𐑪𐑑"
-            }
-        }
-    ],
     "cannula_NN1_𐑒𐑨𐑯𐑘𐑩𐑤𐑩": [
         {
             "Latn": "cannula",
@@ -1595888,6 +1595765,81 @@
             }
         }
     ],
+    "halve_VVB_𐑣𐑨𐑝": [
+        {
+            "Latn": "halve",
+            "Shaw": "𐑣𐑨𐑝",
+            "pos": "VVB",
+            "ipa": "hÆv",
+            "freq": 25,
+            "var": "GenAm",
+            "lemma": {
+                "Latn": "halve",
+                "pos": "VVI",
+                "Shaw": "𐑣𐑭𐑝"
+            }
+        }
+    ],
+    "halve_VVI_𐑣𐑨𐑝": [
+        {
+            "Latn": "halve",
+            "Shaw": "𐑣𐑨𐑝",
+            "pos": "VVI",
+            "ipa": "hÆv",
+            "freq": 77,
+            "var": "GenAm",
+            "lemma": {
+                "Latn": "halve",
+                "pos": "VVI",
+                "Shaw": "𐑣𐑭𐑝"
+            }
+        }
+    ],
+    "halved_AJ0_𐑣𐑨𐑝𐑛": [
+        {
+            "Latn": "halved",
+            "Shaw": "𐑣𐑨𐑝𐑛",
+            "pos": "AJ0",
+            "ipa": "hÆvd",
+            "freq": 17,
+            "var": "GenAm",
+            "lemma": {
+                "Latn": "halved",
+                "pos": "AJ0",
+                "Shaw": "𐑣𐑭𐑝𐑛"
+            }
+        }
+    ],
+    "halved_VVD_𐑣𐑨𐑝𐑛": [
+        {
+            "Latn": "halved",
+            "Shaw": "𐑣𐑨𐑝𐑛",
+            "pos": "VVD",
+            "ipa": "hÆvd",
+            "freq": 63,
+            "var": "GenAm",
+            "lemma": {
+                "Latn": "halve",
+                "pos": "VVI",
+                "Shaw": "𐑣𐑭𐑝"
+            }
+        }
+    ],
+    "halved_VVN_𐑣𐑨𐑝𐑛": [
+        {
+            "Latn": "halved",
+            "Shaw": "𐑣𐑨𐑝𐑛",
+            "pos": "VVN",
+            "ipa": "hÆvd",
+            "freq": 125,
+            "var": "GenAm",
+            "lemma": {
+                "Latn": "halve",
+                "pos": "VVI",
+                "Shaw": "𐑣𐑭𐑝"
+            }
+        }
+    ],
     "halves_NN2_𐑣𐑨𐑝𐑟": [
         {
             "Latn": "halves",
@@ -1595895,14 +1595847,26 @@
             "pos": "NN2",
             "ipa": "hÆvz",
             "freq": 830,
-            "var": "RRPVar",
-            "mergers": [
-                "trap-bath"
-            ],
+            "var": "GenAm",
             "lemma": {
                 "Latn": "half",
                 "pos": "NN1",
                 "Shaw": "𐑣𐑭𐑓"
+            }
+        }
+    ],
+    "halving_VVG_𐑣𐑨𐑝𐑦𐑙": [
+        {
+            "Latn": "halving",
+            "Shaw": "𐑣𐑨𐑝𐑦𐑙",
+            "pos": "VVG",
+            "ipa": "ˈhÆvɪŋ",
+            "freq": 21,
+            "var": "GenAm",
+            "lemma": {
+                "Latn": "halve",
+                "pos": "VVI",
+                "Shaw": "𐑣𐑭𐑝"
             }
         }
     ],
@@ -1603097,6 +1603061,21 @@
             }
         }
     ],
+    "lame_NN1_𐑤𐑱𐑥": [
+        {
+            "Latn": "lame",
+            "Shaw": "𐑤𐑱𐑥",
+            "pos": "NN1",
+            "ipa": "leɪm",
+            "freq": 0,
+            "var": "RRP",
+            "lemma": {
+                "Latn": "lame",
+                "pos": "NN1",
+                "Shaw": "𐑤𐑱𐑥"
+            }
+        }
+    ],
     "lamina_NN1_𐑤𐑨𐑥𐑦𐑯𐑩": [
         {
             "Latn": "lamina",
@@ -1603760,9 +1603739,24 @@
                 "trap-bath"
             ],
             "lemma": {
-                "Latn": "lay",
+                "Latn": "last",
                 "pos": "NN1",
-                "Shaw": "𐑤𐑱"
+                "Shaw": "𐑤𐑭𐑕𐑑"
+            }
+        }
+    ],
+    "lasts_NN2_𐑤𐑭𐑕𐑑𐑕": [
+        {
+            "Latn": "lasts",
+            "Shaw": "𐑤𐑭𐑕𐑑𐑕",
+            "pos": "NN2",
+            "ipa": "lⱭːsts",
+            "freq": 0,
+            "var": "RRP",
+            "lemma": {
+                "Latn": "last",
+                "pos": "NN1",
+                "Shaw": "𐑤𐑭𐑕𐑑"
             }
         }
     ],
