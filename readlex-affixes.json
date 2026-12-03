@@ -2439,7 +2439,6 @@
                 "pos": "AJ0",
                 "Shaw": "-𐑦"
             },
-            "productive": true,
             "attaches_to": [
                 "NN1"
             ],
@@ -2466,7 +2465,6 @@
                 "pos": "AJ0",
                 "Shaw": "-𐑦"
             },
-            "productive": true,
             "attaches_to": [
                 "NN1"
             ],
@@ -2501,7 +2499,6 @@
                 "pos": "AV0",
                 "Shaw": "-𐑤𐑦"
             },
-            "productive": true,
             "attaches_to": [
                 "AJ0"
             ],
@@ -2521,21 +2518,6 @@
                         "strip": "𐑩𐑤"
                     }
                 ]
-            }
-        }
-    ],
-    "-y_NN1_-𐑦": [
-        {
-            "Latn": "-y",
-            "Shaw": "-𐑦",
-            "pos": "NN1",
-            "ipa": "-i",
-            "freq": 0,
-            "var": "RRP",
-            "lemma": {
-                "Latn": "-y",
-                "pos": "NN1",
-                "Shaw": "-𐑦"
             }
         }
     ],
